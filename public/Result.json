@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "Physics": 85,
+    "Chemistry": 78,
+    "Math": 92
+  },
+  {
+    "id": 2,
+    "name": "Bob",
+    "Physics": 72,
+    "Chemistry": 88,
+    "Math": 79
+  },
+  {
+    "id": 3,
+    "name": "Charlie",
+    "Physics": 90,
+    "Chemistry": 85,
+    "Math": 87
+  },
+  {
+    "id": 4,
+    "name": "David",
+    "Physics": 65,
+    "Chemistry": 80,
+    "Math": 60
+  },
+  {
+    "id": 5,
+    "name": "Eva",
+    "Physics": 95,
+    "Chemistry": 92,
+    "Math": 98
+  },
+  {
+    "id": 6,
+    "name": "Frank",
+    "Physics": 80,
+    "Chemistry": 75,
+    "Math": 82
+  },
+  {
+    "id": 7,
+    "name": "Grace",
+    "Physics": 88,
+    "Chemistry": 90,
+    "Math": 85
+  },
+  {
+    "id": 8,
+    "name": "Hannah",
+    "Physics": 76,
+    "Chemistry": 84,
+    "Math": 80
+  },
+  {
+    "id": 9,
+    "name": "Ian",
+    "Physics": 69,
+    "Chemistry": 72,
+    "Math": 74
+  },
+  {
+    "id": 10,
+    "name": "Julia",
+    "Physics": 92,
+    "Chemistry": 89,
+    "Math": 94
+  }
+]
